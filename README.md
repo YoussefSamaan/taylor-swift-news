@@ -1,4 +1,14 @@
-# COMP370_FinalProject
+# News coverage of Taylor Swift
+
+How did the tone of coverage vary by topic? Our McGill COMP 370 team collected articles through GNews and NewsAPI, developed topic categories through open coding, and annotated 500 articles for topic and sentiment.
+
+![Sentiment shares for seven topics, ordered by the share of positive stories](report/Graphs/sentiment_by_topic.png)
+
+**60 of 72 achievement stories were positive**, while 47 of 68 gossip stories were neutral. Controversy was the only topic with a negative majority (22 of 35). Each bar shows percentages within a topic so that topics with different article counts can be compared. These results describe the annotated sample.
+
+[Course report](report/final_project_report.pdf) · [Annotated data](data/annotated_swift_data.json) · [Chart code](scripts/plot_swift.py)
+
+Run `python3 scripts/plot_swift.py` with Matplotlib installed to rebuild the chart from the saved annotations.
 
 ## Getting Taylor Swift Data from GNews and NewsAPI
 - Install the gnews package : ```pip3 install gnews```
